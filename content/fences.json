@@ -1,157 +1,138 @@
 {
-  "price_note": "2026 ranges for the Indianapolis area. Height, style, slope, digging conditions and tear-out of an old fence all move the number. We give you an exact price, in writing, after we measure.",
+  "price_note": "2027 ranges for the Indianapolis area. Height, style, slope, digging conditions and tear-out of an old fence all move the number. We give you an exact price, in writing, after we measure and discuss all options and timeframes.",
   "fences": [
     {
-      "id": "wood",
-      "name": "Wood privacy fences",
-      "short": "Wood",
-      "price_low": 22,
-      "price_high": 40,
-      "blurb": "Classic cedar and pressure-treated pine in 6 ft privacy, shadowbox, board-on-board and picket styles.",
-      "good_for": "Backyard privacy, dog runs, a warm natural look on a budget.",
+      "upkeep": "Stain or seal every 2 to 3 years",
       "points": [
         "Cedar or ground-contact pressure-treated pine",
         "Posts set in concrete below the frost line",
         "Stain and seal option to slow graying",
         "Dog-ear, flat-top, or capped-and-trimmed tops"
       ],
+      "good_for": "Backyard privacy, dog runs, a warm natural look on a budget.",
+      "name": "Wood privacy fences",
       "heights": "4, 5, 6 or 8 ft",
+      "photo": "/photos/privacy-cedar.jpeg",
+      "price_high": 42,
+      "blurb": "Classic cedar and pressure-treated pine in 6 ft privacy, shadowbox, board-on-board and picket styles.",
+      "id": "wood",
+      "short": "Wood",
       "lasts": "15 to 20 years for cedar, 10 to 15 for pine",
-      "upkeep": "Stain or seal every 2 to 3 years",
-      "photo": ""
+      "price_low": 22
     },
     {
-      "id": "vinyl",
-      "name": "Vinyl fences",
-      "short": "Vinyl",
-      "price_low": 28,
-      "price_high": 45,
-      "blurb": "Low-maintenance vinyl privacy, semi-privacy and picket fence in white, tan, gray and woodgrain finishes.",
-      "good_for": "Homeowners who never want to paint or stain again; HOA neighborhoods.",
+      "upkeep": "Hose it off now and then",
       "points": [
         "No painting, staining or rot",
         "Hoses clean with soap and water",
         "Steel-reinforced rails available for wide gates",
         "Strong manufacturer warranties"
       ],
+      "good_for": "Homeowners who never want to paint or stain again; HOA neighborhoods.",
+      "name": "Vinyl fences",
       "heights": "4, 5 or 6 ft",
+      "photo": "/photos/vinyl.jpeg",
+      "price_high": 45,
+      "blurb": "Low-maintenance vinyl privacy, semi-privacy and picket fence in white, tan, gray and woodgrain finishes.",
+      "id": "vinyl",
+      "short": "Vinyl",
       "lasts": "20 to 30 years",
-      "upkeep": "Hose it off now and then",
-      "photo": ""
+      "price_low": 28
     },
     {
-      "id": "aluminum",
-      "name": "Aluminum and ornamental fences",
-      "short": "Aluminum",
-      "price_low": 30,
-      "price_high": 50,
-      "blurb": "Powder-coated aluminum that looks like wrought iron, without the rust. Great for front yards and pools.",
-      "good_for": "Pool code enclosures, front yards, keeping the view open.",
+      "upkeep": "Almost none",
       "points": [
         "Rust-free powder-coated finish",
         "Racks to follow sloped yards",
         "Pool-code self-closing, self-latching gates",
         "Flat-top, spear-top and puppy-picket options"
       ],
+      "good_for": "Pool code enclosures, front yards, keeping the view open.",
+      "name": "Aluminum and ornamental fences",
       "heights": "3, 4, 5 or 6 ft",
+      "photo": "/photos/aluminum.jpeg",
+      "price_high": 50,
+      "blurb": "Powder-coated aluminum that looks like wrought iron, without the rust. Great for front yards and pools.",
+      "id": "aluminum",
+      "short": "Aluminum",
       "lasts": "30 years or more",
-      "upkeep": "Almost none",
-      "photo": ""
+      "price_low": 30
     },
     {
-      "id": "chain-link",
-      "name": "Chain link fences",
-      "short": "Chain link",
-      "price_low": 12,
-      "price_high": 25,
-      "blurb": "Galvanized and black vinyl-coated chain link for yards, dogs, sports areas and commercial lots.",
-      "good_for": "Most fence for the money, pet containment, ball fields.",
+      "upkeep": "Almost none",
       "points": [
         "Galvanized or black and green vinyl-coated",
         "Privacy slats available",
         "Heavy commercial gauge on request",
         "Fast install, often one day for a typical yard"
       ],
+      "good_for": "Most fence for the money, pet containment, ball fields.",
+      "name": "Chain link fences",
       "heights": "3 to 8 ft",
+      "photo": "/photos/chain-link.jpeg",
+      "price_high": 25,
+      "blurb": "Galvanized and black vinyl-coated chain link for yards, dogs, sports areas and commercial lots.",
+      "id": "chain-link",
+      "short": "Chain link",
       "lasts": "15 to 20 years galvanized",
-      "upkeep": "Almost none",
-      "photo": ""
+      "price_low": 12
     },
     {
-      "id": "farm",
-      "name": "Farm and ranch fences",
-      "short": "Farm",
-      "price_low": 8,
-      "price_high": 20,
-      "blurb": "Split rail, three and four-board, and woven wire fencing for acreage, pastures and horse property.",
-      "good_for": "Acreage in Hendricks, Boone, Morgan and Shelby counties; marking property lines.",
+      "upkeep": "Walk the line and tighten once a year",
       "points": [
         "Split rail and board fence",
         "Woven wire and welded wire for livestock",
         "Field and drive gates",
         "Long runs priced by the foot"
       ],
+      "good_for": "Acreage in Hendricks, Boone, Hamilton, Morgan and Shelby counties; marking property lines.",
+      "name": "Farm and ranch fences",
       "heights": "4 to 5 ft",
+      "photo": "/photos/4-board.jpeg",
+      "price_high": 20,
+      "blurb": "Split rail, three and four-board, and woven wire fencing for acreage, pastures and horse property.",
+      "id": "farm",
+      "short": "Farm",
       "lasts": "15 to 20 years for board, longer for wire",
-      "upkeep": "Walk the line and tighten once a year",
-      "photo": "/photos/farm.jpg"
+      "price_low": 10
     },
     {
-      "id": "pool",
-      "name": "Pool fences",
-      "short": "Pool",
-      "price_low": 30,
-      "price_high": 55,
-      "blurb": "Code-minded pool enclosures with self-closing, self-latching gates in aluminum, vinyl or wood.",
-      "good_for": "New pools and replacing failed pool enclosures before an inspection.",
+      "upkeep": "Check the gate latch each season",
       "points": [
         "Built to local barrier height and gap rules",
         "Self-closing, self-latching gates",
         "Aluminum keeps the view of the water",
         "We coordinate with your pool builder"
       ],
+      "good_for": "New pools and replacing failed pool enclosures before an inspection.",
+      "name": "Pool fences",
       "heights": "4 ft and up, to local code",
+      "photo": "",
+      "price_high": 55,
+      "blurb": "Code-minded pool enclosures with self-closing, self-latching gates in aluminum, vinyl or wood.",
+      "id": "pool",
+      "short": "Pool",
       "lasts": "Depends on the material",
-      "upkeep": "Check the gate latch each season",
-      "photo": ""
+      "price_low": 30
     },
     {
-      "id": "commercial",
-      "name": "Commercial fencing",
-      "short": "Commercial",
-      "price_low": 18,
-      "price_high": 45,
-      "blurb": "Security chain link, ornamental steel, dumpster enclosures, and gates for businesses, churches, HOAs and property managers.",
-      "good_for": "Warehouses, storefronts, apartment communities, HOA common areas.",
-      "points": [
-        "Commercial-gauge chain link and ornamental steel",
-        "Dumpster and equipment enclosures",
-        "Swing and cantilever slide gates",
-        "Certificates of insurance on request"
-      ],
-      "heights": "6 to 8 ft and up",
-      "lasts": "20 years or more",
-      "upkeep": "Check gate hardware yearly",
-      "photo": ""
-    },
-    {
-      "id": "gates-repair",
-      "name": "Gates and fence repair",
-      "short": "Repair",
-      "price_low": 0,
-      "price_high": 0,
-      "blurb": "Sagging gates, leaning posts, storm and tree damage, and new gates added to existing fence.",
-      "good_for": "Fixing what you have before you replace it.",
+      "upkeep": "",
       "points": [
         "Gate re-hangs and new hardware",
         "Broken post and panel replacement",
         "Storm and insurance repairs",
         "Adding walk or double drive gates"
       ],
+      "good_for": "Fixing what you have before you replace it.",
+      "name": "Gates and fence repair",
       "heights": "Matches your fence",
+      "photo": "",
+      "price_high": 0,
+      "blurb": "Sagging gates, leaning posts, storm and tree damage, and new gates added to existing fence.",
+      "id": "gates-repair",
+      "short": "Repair",
       "lasts": "",
-      "upkeep": "",
-      "photo": ""
+      "price_low": 0
     }
   ]
 }
