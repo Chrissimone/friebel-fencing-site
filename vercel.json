@@ -1,6 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "buildCommand": "python3 build.py",
-  "outputDirectory": "site"
+  "buildCommand": "python3 build.py && cp -R admin site/admin",
+  "outputDirectory": "site",
+  "redirects": [{ "source": "/admin", "destination": "/admin/", "permanent": false }]
 }

@@ -1,0 +1,300 @@
+# Decap CMS editor at friebelfencing.com/admin. Same forms as .pages.yml.
+backend:
+  name: github
+  repo: Chrissimone/friebel-fencing-site
+  branch: main
+  base_url: https://www.friebelfencing.com
+  auth_endpoint: api/auth
+  commit_messages:
+    update: 'Website edit: {{slug}}'
+    uploadMedia: 'Photo upload: {{path}}'
+site_url: https://www.friebelfencing.com
+display_url: https://www.friebelfencing.com
+logo_url: /logo.png
+media_folder: photos
+public_folder: /photos
+collections:
+- name: site
+  label: Website
+  editor:
+    preview: false
+  files:
+  - label: Phone, email and quote form
+    name: business
+    file: content/business.json
+    fields:
+    - label: Business name
+      name: name
+      required: true
+      widget: string
+    - label: Phone number
+      name: phone
+      hint: Write it the way it should look, like (419) 564-8261. The tap-to-call link updates on its own.
+      required: true
+      widget: string
+    - label: Email
+      name: email
+      required: false
+      widget: string
+    - label: Business hours
+      name: hours
+      hint: 'Optional. Leave blank to hide hours on the site. Example: Mon to Fri 7am to 6pm, Sat 8am to 2pm'
+      required: false
+      widget: string
+    - label: Short description at the bottom of every page
+      name: footer_blurb
+      required: false
+      widget: text
+    - label: Show "Licensed and insured" at the bottom of every page
+      name: show_licensed_insured
+      required: false
+      widget: boolean
+    - label: Quote form address (set up once by Chris S.)
+      name: quote_form_endpoint
+      hint: Where online estimate requests are sent. Leave this alone unless you're changing form services.
+      required: false
+      widget: string
+    - label: Quote form key (set up once by Chris S.)
+      name: quote_form_key
+      hint: Leave this alone.
+      required: false
+      widget: string
+  - label: Fences and prices
+    name: fences
+    file: content/fences.json
+    fields:
+    - label: Note under the price table
+      name: price_note
+      required: false
+      widget: text
+    - label: Fence types
+      name: fences
+      hint: Drag to reorder. The order here is the order on the site.
+      required: false
+      widget: list
+      fields:
+      - label: Full name
+        name: name
+        hint: 'Example: Wood privacy fences'
+        required: true
+        widget: string
+      - label: Short name
+        name: short
+        hint: 'Used in the price table and menus. Example: Wood'
+        required: true
+        widget: string
+      - label: Lowest price per foot ($)
+        name: price_low
+        hint: Just the number, no $ sign. Set both prices to 0 to show "Quoted on site".
+        required: false
+        widget: number
+        value_type: int
+      - label: Highest price per foot ($)
+        name: price_high
+        required: false
+        widget: number
+        value_type: int
+      - label: Description
+        name: blurb
+        required: false
+        widget: text
+      - label: Good for
+        name: good_for
+        required: false
+        widget: text
+      - label: Bullet points
+        name: points
+        required: false
+        widget: list
+        field:
+          label: Item
+          name: item
+          widget: string
+      - label: Heights
+        name: heights
+        required: false
+        widget: string
+      - label: How long it lasts
+        name: lasts
+        required: false
+        widget: string
+      - label: Upkeep
+        name: upkeep
+        required: false
+        widget: string
+      - label: Photo
+        name: photo
+        hint: Optional. Shows next to this fence on the Fences and prices page.
+        required: false
+        widget: image
+      - label: id
+        name: id
+        required: false
+        widget: hidden
+      summary: '{{fields.name}}'
+      collapsed: true
+  - label: Photos and before/after
+    name: work
+    file: content/work.json
+    fields:
+    - label: Before and after jobs
+      name: before_after
+      hint: The first ones show on the home page. Drag to reorder.
+      required: false
+      widget: list
+      fields:
+      - label: Job title
+        name: title
+        hint: 'Example: Board fence along a hayfield'
+        required: true
+        widget: string
+      - label: What we did
+        name: text
+        required: false
+        widget: text
+      - label: Before photo
+        name: before
+        required: true
+        widget: image
+      - label: After photo
+        name: after
+        required: true
+        widget: image
+      summary: '{{fields.title}}'
+      collapsed: true
+    - label: Line next to "Recent work" on the home page
+      name: home_work_note
+      required: false
+      widget: string
+    - label: More photos (Our work page)
+      name: gallery
+      required: false
+      widget: list
+      fields:
+      - label: Photo
+        name: photo
+        required: true
+        widget: image
+      - label: Caption
+        name: caption
+        hint: 'Optional. Example: Black aluminum fence in Carmel'
+        required: false
+        widget: string
+      summary: '{{fields.caption}}'
+      collapsed: true
+    - label: Big photo at the top of the home page
+      name: home_photo
+      required: false
+      widget: image
+    - label: Photo of you or the crew (About page)
+      name: about_photo
+      required: false
+      widget: image
+  - label: Towns and service areas
+    name: areas
+    file: content/areas.json
+    fields:
+    - label: Counties
+      name: counties
+      required: false
+      widget: list
+      fields:
+      - label: County name
+        name: county
+        hint: 'Example: Hamilton County'
+        required: true
+        widget: string
+      - label: Towns
+        name: towns
+        required: false
+        widget: list
+        fields:
+        - label: Town
+          name: name
+          required: true
+          widget: string
+        - label: Town page paragraph
+          name: page_text
+          hint: Write a few sentences here and this town gets its own page that Google can find. Leave blank for no page.
+          required: false
+          widget: text
+        - label: Town page photo
+          name: photo
+          hint: Optional.
+          required: false
+          widget: image
+        summary: '{{fields.name}}'
+        collapsed: true
+      summary: '{{fields.county}}'
+      collapsed: true
+  - label: About you and how a job goes
+    name: about
+    file: content/about.json
+    fields:
+    - label: Intro paragraph at the top of the home page
+      name: home_intro
+      required: false
+      widget: text
+    - label: Intro line on the About page
+      name: about_intro
+      required: false
+      widget: text
+    - label: Your note to customers
+      name: owner_note
+      hint: Leave a blank line between paragraphs.
+      required: false
+      widget: text
+    - label: Signed
+      name: owner_signature
+      required: false
+      widget: string
+    - label: How a job goes (steps)
+      name: steps
+      required: false
+      widget: list
+      fields:
+      - label: Step
+        name: title
+        required: false
+        widget: string
+      - label: Details
+        name: text
+        required: false
+        widget: text
+      summary: '{{fields.title}}'
+      collapsed: true
+    - label: What customers can hold you to (About page)
+      name: promises
+      required: false
+      widget: list
+      fields:
+      - label: Promise
+        name: title
+        required: false
+        widget: string
+      - label: Details
+        name: text
+        required: false
+        widget: text
+      summary: '{{fields.title}}'
+      collapsed: true
+  - label: Questions and answers
+    name: faq
+    file: content/faq.json
+    fields:
+    - label: Questions
+      name: questions
+      hint: The first four also show on the home page.
+      required: false
+      widget: list
+      fields:
+      - label: Question
+        name: question
+        required: true
+        widget: string
+      - label: Answer
+        name: answer
+        required: true
+        widget: text
+      summary: '{{fields.question}}'
+      collapsed: true
