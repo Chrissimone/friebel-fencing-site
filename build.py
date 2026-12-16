@@ -126,7 +126,8 @@ TEL = f'<a href="tel:{BIZ["phone_raw"]}">{BIZ["phone"]}</a>'
 
 def page(fname, title, desc, body, schema=None):
     nav = "".join(f'<a href="{h}"{" aria-current=page" if h == fname else ""}>{t}</a>' for h, t in NAV)
-    ld = f'<script type="application/ld+json">{json.dumps(schema).replace("</", "<\\/")}</script>' if schema else ""
+    ld_json = json.dumps(schema).replace("</", "<\\/")  # kept out of the f-string so Python before 3.12 can run this
+    ld = f'<script type="application/ld+json">{ld_json}</script>' if schema else ""
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title>
