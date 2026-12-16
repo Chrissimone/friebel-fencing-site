@@ -1,0 +1,138 @@
+# Pages CMS setup: this decides what the owner sees in the editor at app.pagescms.org.
+# Every "Save" commits to GitHub, and Vercel rebuilds the live site in about a minute.
+media:
+  input: photos
+  output: /photos
+  extensions: [jpg, jpeg, png, webp]
+
+content:
+  - name: business
+    label: Phone, email and quote form
+    type: file
+    path: content/business.json
+    fields:
+      - { name: name, label: Business name, type: string, required: true }
+      - { name: phone, label: Phone number, type: string, required: true, description: "Write it the way it should look, like (419) 564-8261. The tap-to-call link updates on its own." }
+      - { name: email, label: Email, type: string }
+      - { name: hours, label: Business hours, type: string, description: "Optional. Leave blank to hide hours on the site. Example: Mon to Fri 7am to 6pm, Sat 8am to 2pm" }
+      - { name: footer_blurb, label: Short description at the bottom of every page, type: text }
+      - { name: show_licensed_insured, label: Show "Licensed and insured" at the bottom of every page, type: boolean }
+      - { name: quote_form_endpoint, label: Quote form address (set up once by Chris S.), type: string, description: "Where online estimate requests are sent. Leave this alone unless you're changing form services." }
+      - { name: quote_form_key, label: Quote form key (set up once by Chris S.), type: string, description: "Leave this alone." }
+
+  - name: fences
+    label: Fences and prices
+    type: file
+    path: content/fences.json
+    fields:
+      - { name: price_note, label: Note under the price table, type: text }
+      - name: fences
+        label: Fence types
+        type: object
+        list: true
+        description: "Drag to reorder. The order here is the order on the site."
+        collapsible: { collapsed: true, summary: "{fields.name}" }
+        fields:
+          - { name: name, label: Full name, type: string, required: true, description: "Example: Wood privacy fences" }
+          - { name: short, label: Short name, type: string, required: true, description: "Used in the price table and menus. Example: Wood" }
+          - { name: price_low, label: Lowest price per foot ($), type: number, description: "Just the number, no $ sign. Set both prices to 0 to show \"Quoted on site\"." }
+          - { name: price_high, label: Highest price per foot ($), type: number }
+          - { name: blurb, label: Description, type: text }
+          - { name: good_for, label: Good for, type: text }
+          - { name: points, label: Bullet points, type: string, list: true }
+          - { name: heights, label: Heights, type: string }
+          - { name: lasts, label: How long it lasts, type: string }
+          - { name: upkeep, label: Upkeep, type: string }
+          - { name: photo, label: Photo, type: image, description: "Optional. Shows next to this fence on the Fences and prices page." }
+          - { name: id, type: string, hidden: true }
+
+  - name: work
+    label: Photos and before/after
+    type: file
+    path: content/work.json
+    fields:
+      - name: before_after
+        label: Before and after jobs
+        type: object
+        list: true
+        description: "The first ones show on the home page. Drag to reorder."
+        collapsible: { collapsed: true, summary: "{fields.title}" }
+        fields:
+          - { name: title, label: Job title, type: string, required: true, description: "Example: Board fence along a hayfield" }
+          - { name: text, label: What we did, type: text }
+          - { name: before, label: Before photo, type: image, required: true }
+          - { name: after, label: After photo, type: image, required: true }
+      - { name: home_work_note, label: Line next to "Recent work" on the home page, type: string }
+      - name: gallery
+        label: More photos (Our work page)
+        type: object
+        list: true
+        collapsible: { collapsed: true, summary: "{fields.caption}" }
+        fields:
+          - { name: photo, label: Photo, type: image, required: true }
+          - { name: caption, label: Caption, type: string, description: "Optional. Example: Black aluminum fence in Carmel" }
+      - { name: home_photo, label: Big photo at the top of the home page, type: image }
+      - { name: about_photo, label: Photo of you or the crew (About page), type: image }
+
+  - name: areas
+    label: Towns and service areas
+    type: file
+    path: content/areas.json
+    fields:
+      - name: counties
+        label: Counties
+        type: object
+        list: true
+        collapsible: { collapsed: true, summary: "{fields.county}" }
+        fields:
+          - { name: county, label: County name, type: string, required: true, description: "Example: Hamilton County" }
+          - name: towns
+            label: Towns
+            type: object
+            list: true
+            collapsible: { collapsed: true, summary: "{fields.name}" }
+            fields:
+              - { name: name, label: Town, type: string, required: true }
+              - { name: page_text, label: Town page paragraph, type: text, description: "Write a few sentences here and this town gets its own page that Google can find. Leave blank for no page." }
+              - { name: photo, label: Town page photo, type: image, description: "Optional." }
+
+  - name: about
+    label: About you and how a job goes
+    type: file
+    path: content/about.json
+    fields:
+      - { name: home_intro, label: Intro paragraph at the top of the home page, type: text }
+      - { name: about_intro, label: Intro line on the About page, type: text }
+      - { name: owner_note, label: Your note to customers, type: text, description: "Leave a blank line between paragraphs." }
+      - { name: owner_signature, label: Signed, type: string }
+      - name: steps
+        label: How a job goes (steps)
+        type: object
+        list: true
+        collapsible: { collapsed: true, summary: "{fields.title}" }
+        fields:
+          - { name: title, label: Step, type: string }
+          - { name: text, label: Details, type: text }
+      - name: promises
+        label: What customers can hold you to (About page)
+        type: object
+        list: true
+        collapsible: { collapsed: true, summary: "{fields.title}" }
+        fields:
+          - { name: title, label: Promise, type: string }
+          - { name: text, label: Details, type: text }
+
+  - name: faq
+    label: Questions and answers
+    type: file
+    path: content/faq.json
+    fields:
+      - name: questions
+        label: Questions
+        type: object
+        list: true
+        description: "The first four also show on the home page."
+        collapsible: { collapsed: true, summary: "{fields.question}" }
+        fields:
+          - { name: question, label: Question, type: string, required: true }
+          - { name: answer, label: Answer, type: text, required: true }

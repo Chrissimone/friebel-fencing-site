@@ -1,0 +1,29 @@
+{
+  "home_photo": "/photos/home.jpg",
+  "about_photo": "",
+  "before_after": [
+    {
+      "title": "Board fence along a hayfield",
+      "text": "The old board fence was broken down and leaning. We tore it out and built a new black four-board fence along the drive.",
+      "before": "/photos/ba1-before.jpg",
+      "after": "/photos/ba1-after.jpg"
+    },
+    {
+      "title": "Overgrown fence line",
+      "text": "A fence line lost in brush. We cleared it, set new wood posts and ran woven wire the length of the field.",
+      "before": "/photos/ba2-before.jpg",
+      "after": "/photos/ba2-after.jpg"
+    }
+  ],
+  "gallery": [
+    {
+      "photo": "/photos/gallery-1.jpg",
+      "caption": ""
+    },
+    {
+      "photo": "/photos/gallery-2.jpg",
+      "caption": ""
+    }
+  ],
+  "home_work_note": "A farm property outside Indianapolis."
+}

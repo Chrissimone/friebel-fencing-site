@@ -1,0 +1,10 @@
+{
+  "name": "Friebel Fencing",
+  "phone": "(419) 564-8261",
+  "email": "friebelfencingllc@gmail.com",
+  "hours": "",
+  "quote_form_endpoint": "https://api.web3forms.com/submit",
+  "quote_form_key": "",
+  "footer_blurb": "Wood, vinyl, aluminum, chain link and farm fence for homes and businesses around Indianapolis.",
+  "show_licensed_insured": true
+}

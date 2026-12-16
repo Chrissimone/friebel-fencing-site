@@ -1,0 +1,54 @@
+{
+  "home_intro": "We build wood privacy, vinyl, aluminum, chain link and farm fence for homes and businesses in Marion County and the counties around it. You get an itemized price in writing before anything goes in the ground, and you deal with the owner from the first call to the last post.",
+  "about_intro": "A small Indianapolis fence company that would rather do fewer jobs right than more jobs fast.",
+  "owner_note": "Friebel Fencing, LLC is a small, local company. When you call, you get me, not a call center. I'll walk your yard with you, tell you what I'd put in if it were my house, and write down a price that doesn't change unless the job does.\n\nIf something isn't right after we leave, call me and we'll come back and make it right.",
+  "owner_signature": "Chris Friebel, owner",
+  "steps": [
+    {
+      "title": "You call or send the form.",
+      "text": "Tell us roughly what you want and where. Photos of the yard help if you have them."
+    },
+    {
+      "title": "We come out and measure.",
+      "text": "We walk the line with you, look at gates, slope and trees, and talk through materials. No charge."
+    },
+    {
+      "title": "You get a written price.",
+      "text": "Every part is listed: posts, panels or pickets, gates, hardware, tear-out and haul-away. The price holds unless the job changes."
+    },
+    {
+      "title": "We handle permits and 811.",
+      "text": "We check what your city and HOA require and call Indiana 811 to have utilities marked before we dig."
+    },
+    {
+      "title": "We build it.",
+      "text": "Posts go in concrete below the frost line. Most backyard fences take one to three days."
+    },
+    {
+      "title": "We walk it with you.",
+      "text": "We clean up, haul off the scraps, and check every gate with you before we call it done."
+    }
+  ],
+  "promises": [
+    {
+      "title": "A written, itemized price.",
+      "text": "Posts, panels, gates, hardware, tear-out and haul-away, each on its own line."
+    },
+    {
+      "title": "Posts in concrete, below the frost line.",
+      "text": "Indiana winters heave shallow posts. Ours go deep enough that they don't."
+    },
+    {
+      "title": "811 before every dig.",
+      "text": "Utilities get marked before a single hole goes in."
+    },
+    {
+      "title": "A clean yard.",
+      "text": "We haul off the old fence and the scraps, and rake out the post holes."
+    },
+    {
+      "title": "A workmanship warranty.",
+      "text": "If something we built comes loose or sags, we come back and fix it."
+    }
+  ]
+}

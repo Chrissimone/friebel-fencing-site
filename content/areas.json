@@ -1,0 +1,174 @@
+{
+  "counties": [
+    {
+      "county": "Marion County",
+      "towns": [
+        {
+          "name": "Indianapolis",
+          "page_text": "From older city lots with alley access to newer subdivisions on the edges of the county, Indianapolis yards come in every shape. We build privacy fence for tight lots, front-yard picket for historic blocks, and chain link for dogs and kids.",
+          "photo": ""
+        },
+        {
+          "name": "Lawrence",
+          "page_text": "Lawrence homeowners often want a solid privacy fence or a dog-friendly chain link run. We handle the layout around mature trees and existing utilities.",
+          "photo": ""
+        },
+        {
+          "name": "Beech Grove",
+          "page_text": "",
+          "photo": ""
+        },
+        {
+          "name": "Speedway",
+          "page_text": "",
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "county": "Hamilton County",
+      "towns": [
+        {
+          "name": "Carmel",
+          "page_text": "Many Carmel neighborhoods have HOA rules on fence height, material and color. We help you put together the drawing and product details your HOA asks for before we schedule the install.",
+          "photo": ""
+        },
+        {
+          "name": "Fishers",
+          "page_text": "Fishers yards are often in HOA communities with fence guidelines, and many back up to ponds or common areas. Aluminum and vinyl are popular choices here, and we help with HOA paperwork.",
+          "photo": ""
+        },
+        {
+          "name": "Noblesville",
+          "page_text": "Noblesville mixes established neighborhoods near downtown with newer subdivisions and acreage to the north and east. We build everything from picket and privacy to farm fence.",
+          "photo": ""
+        },
+        {
+          "name": "Westfield",
+          "page_text": "Westfield is growing fast, and new homeowners often need a fence soon after closing. We help with HOA approval and can usually get you on the schedule quickly.",
+          "photo": ""
+        },
+        {
+          "name": "Cicero",
+          "page_text": "",
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "county": "Hendricks County",
+      "towns": [
+        {
+          "name": "Avon",
+          "page_text": "Avon families often want privacy fence or a pet-friendly yard. We work around drainage swales and easements that are common in Hendricks County subdivisions.",
+          "photo": ""
+        },
+        {
+          "name": "Plainfield",
+          "page_text": "In Plainfield we install residential privacy fence as well as commercial chain link for the businesses along the I-70 corridor.",
+          "photo": ""
+        },
+        {
+          "name": "Brownsburg",
+          "page_text": "Brownsburg yards range from subdivision lots to a few acres. We build wood, vinyl and aluminum fence, plus split rail and board fence where there is more ground to cover.",
+          "photo": ""
+        },
+        {
+          "name": "Danville",
+          "page_text": "",
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "county": "Boone County",
+      "towns": [
+        {
+          "name": "Zionsville",
+          "page_text": "Zionsville homeowners lean toward ornamental aluminum and quality wood that suits the town's look. Larger lots and horse properties nearby also call for board and split rail fence.",
+          "photo": ""
+        },
+        {
+          "name": "Whitestown",
+          "page_text": "",
+          "photo": ""
+        },
+        {
+          "name": "Lebanon",
+          "page_text": "",
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "county": "Johnson County",
+      "towns": [
+        {
+          "name": "Greenwood",
+          "page_text": "Greenwood is one of the busiest fence markets on the south side. Privacy fence and chain link for dogs are the top requests, and many neighborhoods have HOA guidelines we help you follow.",
+          "photo": ""
+        },
+        {
+          "name": "Franklin",
+          "page_text": "Franklin has older homes near the historic downtown and newer neighborhoods on the edges of town. Picket fence suits the older blocks, and privacy fence the newer ones.",
+          "photo": ""
+        },
+        {
+          "name": "Whiteland",
+          "page_text": "",
+          "photo": ""
+        },
+        {
+          "name": "Bargersville",
+          "page_text": "",
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "county": "Hancock County",
+      "towns": [
+        {
+          "name": "Greenfield",
+          "page_text": "Greenfield and the rest of Hancock County include subdivisions and small acreage. We build backyard privacy fence and longer farm-style runs.",
+          "photo": ""
+        },
+        {
+          "name": "McCordsville",
+          "page_text": "",
+          "photo": ""
+        },
+        {
+          "name": "Fortville",
+          "page_text": "",
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "county": "Morgan County",
+      "towns": [
+        {
+          "name": "Mooresville",
+          "page_text": "Mooresville and Morgan County properties are often larger, with uneven ground. We step or rack fence to follow slopes and build farm fence for acreage.",
+          "photo": ""
+        },
+        {
+          "name": "Martinsville",
+          "page_text": "",
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "county": "Shelby County",
+      "towns": [
+        {
+          "name": "Shelbyville",
+          "page_text": "",
+          "photo": ""
+        }
+      ]
+    }
+  ]
+}
