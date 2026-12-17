@@ -63,6 +63,19 @@ collections:
     name: fences
     file: content/fences.json
     fields:
+    - label: Price section heading
+      name: price_title
+      required: false
+      widget: string
+    - label: Sentence next to the price heading
+      name: price_intro
+      required: false
+      widget: text
+    - label: Price column heading
+      name: price_column
+      hint: 'Example: Typical Residential Price'
+      required: false
+      widget: string
     - label: Note under the price table
       name: price_note
       required: false
@@ -83,13 +96,13 @@ collections:
         hint: 'Used in the price table and menus. Example: Wood'
         required: true
         widget: string
-      - label: Lowest price per foot ($)
+      - label: Low end of typical residential price ($)
         name: price_low
         hint: Just the number, no $ sign. Set both prices to 0 to show "Quoted on site".
         required: false
         widget: number
         value_type: int
-      - label: Highest price per foot ($)
+      - label: High end of typical residential price ($)
         name: price_high
         required: false
         widget: number

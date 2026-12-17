@@ -40,6 +40,9 @@ if "web3forms" in BIZ["form_action"] and not BIZ["form_key"]: BIZ["form_action"]
 
 _f = load("fences")
 PRICE_NOTE = _f.get("price_note", "")
+PRICE_TITLE = _f.get("price_title") or "What a fence costs here"
+PRICE_INTRO = _f.get("price_intro", "")
+PRICE_COL = _f.get("price_column") or "Typical Residential Price"
 TYPES, SPEC = [], {}
 for t in _f.get("fences", []):
     if not t.get("name"): continue
@@ -165,8 +168,8 @@ def schema_biz(area=None):
             "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": t["name"]}} for t in TYPES]}
 
 def rate_table():
-    rows = "".join(f'<tr><td><a href="services.html#{t["id"]}">{E(t["short"])}</a></td><td class="n" data-l="Per foot">{per_ft(t)}</td><td class="n" data-l="150 ft, 1 gate">{typical(t)}</td><td data-l="Lasts">{E(SPEC[t["id"]][1] or "Depends on the fence")}</td><td data-l="Upkeep">{E(SPEC[t["id"]][2] or "None")}</td></tr>' for t in TYPES)
-    return f"""<div class="scroll"><table class="stack"><thead><tr><th>Fence</th><th class="n">Per foot, installed</th><th class="n">150 ft with 1 gate</th><th>How long it lasts</th><th>Upkeep</th></tr></thead><tbody>{rows}</tbody></table></div>
+    rows = "".join(f'<tr><td><a href="services.html#{t["id"]}">{E(t["short"])}</a></td><td class="n" data-l="{E(PRICE_COL)}">{per_ft(t)}</td><td data-l="Lasts">{E(SPEC[t["id"]][1] or "Depends on the fence")}</td><td data-l="Upkeep">{E(SPEC[t["id"]][2] or "None")}</td></tr>' for t in TYPES)
+    return f"""<div class="scroll"><table class="stack"><thead><tr><th>Fence</th><th class="n">{E(PRICE_COL)}</th><th>How long it lasts</th><th>Upkeep</th></tr></thead><tbody>{rows}</tbody></table></div>
 <p class="small soft" style="margin-top:14px">{E(PRICE_NOTE)}</p>"""
 
 def callbox(label="Call or text for a free estimate"):
@@ -214,8 +217,8 @@ def home():
 {callbox()}<div class="actions"><a class="btn" href="quote.html">Request an estimate online</a><a class="btn out" href="#prices">See prices</a></div></div>
 <div>{hero_right}</div></div></div></section>
 {('<section class="ruled"><div class="wrap"><div class="split" style="align-items:end;margin-bottom:28px"><h2 style="margin:0">Recent work, before and after</h2><p class="soft" style="margin:0">' + E(WORK.get("home_work_note", "")) + ' <a href="gallery.html">See more of our work</a></p></div><div class="bas">' + before_after() + '</div></div></section>') if PAIRS else ''}
-<section class="ruled" id="prices"><div class="wrap"><div class="split" style="align-items:end;margin-bottom:28px"><h2 style="margin:0">What a fence costs here</h2>
-<p class="soft" style="margin:0">A 150-foot backyard with one walk gate is one of the most common jobs we see, so we worked that out for every fence type.</p></div>{rate_table()}</div></section>
+<section class="ruled" id="prices"><div class="wrap"><div class="split" style="align-items:end;margin-bottom:28px"><h2 style="margin:0">{E(PRICE_TITLE)}</h2>
+<p class="soft" style="margin:0">{E(PRICE_INTRO)}</p></div>{rate_table()}</div></section>
 <section class="tint"><div class="wrap split flip"><div><h2>How a job goes</h2><p class="soft">Start to finish. Nothing gets dug until you've signed off on the price.</p></div><div style="margin-top:-28px">{HOW}</div></div></section>
 <section><div class="wrap split even"><div><h2>Who you're dealing with</h2>{img(WORK.get("about_photo"), "The Friebel Fencing owner and crew")}</div><div>{NOTE}</div></div></section>
 <section class="ruled"><div class="wrap"><div class="split" style="align-items:end;margin-bottom:20px"><h2 style="margin:0">Where we work</h2><p class="soft" style="margin:0">Indianapolis and the towns around it. Near the edge? Call anyway.</p></div>{areas()}</div></section>
@@ -227,7 +230,7 @@ def services():
     secs = []
     for t in TYPES:
         h, life, keep = SPEC[t["id"]]
-        spec = f'<tr><th>Price</th><td>{per_ft(t)}{" per foot installed" if t["hi"] else ""}</td></tr><tr><th>150 ft, 1 gate</th><td>{typical(t)}</td></tr><tr><th>Heights</th><td>{E(h)}</td></tr>'
+        spec = f'<tr><th>{E(PRICE_COL)}</th><td>{per_ft(t)}</td></tr><tr><th>Heights</th><td>{E(h)}</td></tr>'
         if life: spec += f'<tr><th>Lasts</th><td>{E(life)}</td></tr><tr><th>Upkeep</th><td>{E(keep)}</td></tr>'
         secs.append(f"""<div class="type" id="{t['id']}"><div class="split"><div><h2>{E(t['name'])}</h2>{img(t['photo'], t['name'])}<p class="lede">{E(t['blurb'])}</p>{f"<p><b>Good for:</b> {E(t['best'])}</p>" if t['best'] else ""}</div>
 <div><table class="spec">{spec}</table><ul>{''.join(f'<li>{E(x)}</li>' for x in t['points'])}</ul><a class="btn" href="quote.html#{t['id']}">Get an estimate</a></div></div></div>""")
@@ -235,7 +238,7 @@ def services():
     body = f"""<section class="hero" style="padding-bottom:24px"><div class="wrap">{crumbs(("Fences and prices", ""))}<h1>Fences and prices</h1>
 <p class="lede">Everything we install, what it costs around Indianapolis, and how long it lasts.</p><div class="jump">{jump}</div></div></section>
 <section class="ruled"><div class="wrap">{''.join(secs)}<p class="small soft">{E(PRICE_NOTE)}</p></div></section>{close()}"""
-    return page("services.html", "Fence Types and Prices | Friebel Fencing Indianapolis", "Wood, vinyl, aluminum, chain link, farm, pool and commercial fence installed around Indianapolis, with 2026 prices per foot.", body, schema_biz())
+    return page("services.html", "Fence Types and Prices | Friebel Fencing Indianapolis", "Wood, vinyl, aluminum, chain link, farm, pool and commercial fence installed around Indianapolis, with typical prices.", body, schema_biz())
 
 def service_areas():
     body = f"""<section class="hero"><div class="wrap">{crumbs(("Where we work", ""))}<div class="split"><div><h1>Where we work</h1>

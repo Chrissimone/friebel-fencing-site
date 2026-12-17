@@ -25,6 +25,9 @@ content:
     type: file
     path: content/fences.json
     fields:
+      - { name: price_title, label: Price section heading, type: string }
+      - { name: price_intro, label: Sentence next to the price heading, type: text }
+      - { name: price_column, label: Price column heading, type: string, description: "Example: Typical Residential Price" }
       - { name: price_note, label: Note under the price table, type: text }
       - name: fences
         label: Fence types
@@ -35,8 +38,8 @@ content:
         fields:
           - { name: name, label: Full name, type: string, required: true, description: "Example: Wood privacy fences" }
           - { name: short, label: Short name, type: string, required: true, description: "Used in the price table and menus. Example: Wood" }
-          - { name: price_low, label: Lowest price per foot ($), type: number, description: "Just the number, no $ sign. Set both prices to 0 to show \"Quoted on site\"." }
-          - { name: price_high, label: Highest price per foot ($), type: number }
+          - { name: price_low, label: Low end of typical residential price ($), type: number, description: "Just the number, no $ sign. Set both prices to 0 to show \"Quoted on site\"." }
+          - { name: price_high, label: High end of typical residential price ($), type: number }
           - { name: blurb, label: Description, type: text }
           - { name: good_for, label: Good for, type: text }
           - { name: points, label: Bullet points, type: string, list: true }
