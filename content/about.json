@@ -1,12 +1,12 @@
 {
-  "home_intro": "Friebel Fencing is a Veteran owned small business, installing wood, vinyl, aluminum, chain link and farm fence for homes and businesses in the Marion County and surrounding communities. You get a customized price in writing before anything goes in the ground, and you deal with the owner from the first call to the last post.",
-  "about_intro": "A small Indianapolis fence company that would rather do fewer jobs right than more jobs fast.",
-  "owner_note": "Friebel Fencing, LLC is a small, locally owned Veteran company. When you call, we walk you through the process. We will setup a time to discuss over the phone, then a face to face walk through of what you are looking to achieve. Owner, Chris Friebel, is a 4th generation construction business owner with a Bachelors and master's in civil engineering. Friebel Fencing is built on, \"Under Promising, Over Delivering\". Customer response and quality are what we strive for. \n\nColossians 3:23 \"Work willingly at whatever you do, as though you were working for the Lord rather than for people\"",
+  "home_intro": "Friebel Fencing, LLC is a Veteran owned small business, installing wood, vinyl, aluminum, chain link and farm fence for Residential and Agriculture in the Marion County and surrounding communities. You get a customized price in writing before anything goes in the ground, and you deal with the owner from the first call to the last post.",
+  "about_intro": "A small Indianapolis fence company that would rather do fewer jobs right, than more jobs fast.",
+  "owner_note": "Friebel Fencing, LLC is a small, locally owned Veteran company. When you call, we walk you through the process. We will setup a time to discuss over the phone, then a face to face walk through of what you are looking to achieve. Owner, Chris Friebel, is a 4th generation construction business owner with a Bachelors and master's in civil engineering. Friebel Fencing is built on, \"Under Promise, Over Deliver\". Customer response and quality are what we strive for. \n\nColossians 3:23 \"Work willingly at whatever you do, as though you were working for the Lord rather than for people\"",
   "owner_signature": "Chris Friebel, Owner/Operater",
   "steps": [
     {
       "title": "You call or send the form.",
-      "text": "Tell us roughly what you want and where. Photos of the yard help if you have them."
+      "text": "Tell us what you want and where. Photos of the yard help if you have them."
     },
     {
       "title": "We come out and measure.",
@@ -31,16 +31,16 @@
   ],
   "promises": [
     {
-      "title": "A written, itemized price.",
-      "text": "Posts, panels, gates, hardware, tear-out and haul-away, each on its own line."
-    },
-    {
-      "title": "Posts in concrete, below the frost line.",
-      "text": "Indiana winters heave shallow posts. Ours go deep enough that they don't."
+      "title": "A written quote.",
+      "text": ""
     },
     {
       "title": "811 before every dig.",
       "text": "Utilities get marked before a single hole goes in."
+    },
+    {
+      "title": "Posts in concrete, below the frost line.",
+      "text": "Indiana winters heave shallow posts. Ours go deep enough that they don't."
     },
     {
       "title": "A clean yard.",
