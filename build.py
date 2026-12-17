@@ -292,18 +292,10 @@ def quote():
 <label>Anything we should know? HOA rules, a slope, dogs, a deadline<textarea name="notes"></textarea></label>
 <p class="err" id="err" hidden>We need your name, phone number and ZIP code to call you back.</p>
 <button class="btn" type="submit" style="width:100%">Send my request</button><div class="ok" id="ok" role="status"></div></form>
-<aside class="est" aria-live="polite"><b>Rough price for what you've entered</b><div class="big" id="est">$0</div><p class="soft small" id="estd"></p>
-<p class="small soft">This is a ballpark from typical 2026 Indianapolis prices, not a quote. We'll give you an exact written price after we measure.</p></aside></div></section>
+<div>{callbox()}</div></div></section>
 <script>{{
-const f=document.getElementById('q'),est=document.getElementById('est'),estd=document.getElementById('estd');
-const fmt=n=>'$'+(Math.round(n/50)*50).toLocaleString('en-US');
+const f=document.getElementById('q');
 const h=location.hash.slice(1);if(h){{const r=f.querySelector('input[name=type][value="'+CSS.escape(h)+'"]');if(r)r.checked=true}}
-function calc(){{const r=f.querySelector('input[name=type]:checked'),L=Math.max(0,+document.getElementById('len').value||0),wg=+document.getElementById('wg').value||0,dg=+document.getElementById('dg').value||0,rm=document.getElementById('rm').checked;
-const lo=+r.dataset.lo,hi=+r.dataset.hi;if(!hi){{est.textContent='Priced on site';estd.textContent='Repairs and gate work are priced once we see the damage. Most small repairs take one visit.';return}}
-const g=[wg*350+dg*800,wg*700+dg*1800],o=rm?[L*3,L*6]:[0,0],n=wg+dg;
-est.textContent=fmt(L*lo+g[0]+o[0])+' to '+fmt(L*hi+g[1]+o[1]);
-estd.textContent=L+' ft at $'+lo+' to $'+hi+' a foot'+(n?', '+n+' gate'+(n>1?'s':''):'')+(rm?', and tear-out of the old fence':'')+'.'}}
-f.addEventListener('input',calc);f.addEventListener('change',calc);calc();
 f.addEventListener('submit',async e=>{{e.preventDefault();const d=new FormData(f),err=document.getElementById('err'),ok=document.getElementById('ok');
 if(!d.get('name')||!d.get('phone')||!d.get('zip')){{err.hidden=false;return}}err.hidden=true;ok.style.display='block';
 if(f.action.includes('NOT_CONNECTED')){{ok.textContent='Preview only: this form is not hooked up yet, so nothing was sent.';return}}
