@@ -1,20 +1,19 @@
 {
-  "home_photo": "/photos/home.jpg",
-  "about_photo": "",
   "before_after": [
     {
-      "title": "Board fence along a hayfield",
-      "text": "The old board fence was broken down and leaning. We tore it out and built a new black four-board fence along the drive.",
+      "title": "A Four-Board Driveway Entry fence",
+      "text": "The old Four-board fence was broken down and leaning. We tore it out and built a new four-board fence along the drive.",
       "before": "/photos/ba1-before.jpg",
       "after": "/photos/ba1-after.jpg"
     },
     {
       "title": "Overgrown fence line",
-      "text": "A fence line lost in brush. We cleared it, set new wood posts and ran woven wire the length of the field.",
+      "text": "An Agriculture fence line lost in brush. We cleared it, re-stretched the existing woven wire for the length of the field.",
       "before": "/photos/ba2-before.jpg",
       "after": "/photos/ba2-after.jpg"
     }
   ],
+  "home_work_note": "A farm property outside Indianapolis.",
   "gallery": [
     {
       "photo": "/photos/gallery-1.jpg",
@@ -25,5 +24,6 @@
       "caption": ""
     }
   ],
-  "home_work_note": "A farm property outside Indianapolis."
+  "home_photo": "/photos/home.jpg",
+  "about_photo": ""
 }
