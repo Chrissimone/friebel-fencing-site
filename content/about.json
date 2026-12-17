@@ -1,7 +1,7 @@
 {
   "home_intro": "Friebel Fencing, LLC is a Veteran owned small business, installing wood, vinyl, aluminum, chain link and farm fence for Residential and Agriculture in the Marion County and surrounding communities. You get a customized price in writing before anything goes in the ground, and you deal with the owner from the first call to the last post.",
   "about_intro": "A small Indianapolis fence company that would rather do fewer jobs right, than more jobs fast.",
-  "owner_note": "Friebel Fencing, LLC is a small, locally owned Veteran company. When you call, we walk you through the process. We will setup a time to discuss over the phone, then a face to face walk through of what you are looking to achieve. Owner, Chris Friebel, is a 4th generation construction business owner with a Bachelors and master's in civil engineering. Friebel Fencing is built on, \"Under Promise, Over Deliver\". Customer response and quality are what we strive for. \n\nColossians 3:23 \"Work willingly at whatever you do, as though you were working for the Lord rather than for people\"",
+  "owner_note": "Friebel Fencing, LLC is a small, locally owned Veteran company. When you call, we walk you through the process. We will setup a time to discuss over the phone, then a face to face walk through of what you are looking to achieve. Owner, Chris Friebel, is a 4th generation construction business owner with a Bachelors and master's in civil engineering. Friebel Fencing is built on, \"Under Promise, Over Deliver\". Customer satisfaction and quality are what we strive for. \n\nColossians 3:23 \"Work willingly at whatever you do, as though you were working for the Lord rather than for people\"",
   "owner_signature": "Chris Friebel, Owner/Operater",
   "steps": [
     {
@@ -9,12 +9,12 @@
       "text": "Tell us what you want and where. Photos of the yard help if you have them."
     },
     {
-      "title": "We come out and measure.",
+      "title": "We setup a time/date to walk you're property.",
       "text": "We walk the line with you, look at gates, slope and trees, and talk through materials. No charge."
     },
     {
       "title": "You get a written price.",
-      "text": "Every part is listed: posts, panels or pickets, gates, hardware, tear-out and haul-away. The price holds unless the job changes."
+      "text": "A detailed quote with scope of work, fence type, gates, hardware, tear-out and haul-away. Once the client agrees, quote is executed, a schedule is set and the price holds unless the job changes per the executed quote."
     },
     {
       "title": "We handle permits and 811.",
@@ -22,11 +22,11 @@
     },
     {
       "title": "We build it.",
-      "text": "Posts go in concrete below the frost line. Most backyard fences take one to three days."
+      "text": "Posts go in concrete below the frost line. We clean up and haul off all construction debris. Most backyard fences take one to three days. "
     },
     {
       "title": "We walk it with you.",
-      "text": "We clean up, haul off the scraps, and check every gate with you before we call it done."
+      "text": "A final walk through with client is encouraged before we close out the job."
     }
   ],
   "promises": [
