@@ -1,8 +1,8 @@
 {
-  "price_note": "2027 ranges for the Indianapolis area. Height, style, slope, digging conditions and tear-out of an old fence all move the number. We give you an exact price, in writing, after we measure and discuss all options and timeframes.",
+  "price_note": "2027 ranges for the Indianapolis area. Height, length, style, slope, digging conditions and tear-out of an old fence all move the number. We give you an exact price, in writing, after we measure and discuss all options and timeframes.",
   "fences": [
     {
-      "upkeep": "Stain or seal every 2 to 3 years",
+      "upkeep": "Recommended stain or seal every 2 to 3 years",
       "points": [
         "Cedar or ground-contact pressure-treated pine",
         "Posts set in concrete below the frost line",
@@ -13,12 +13,12 @@
       "name": "Wood privacy fences",
       "heights": "4, 5, 6 or 8 ft",
       "photo": "/photos/privacy-cedar.jpeg",
-      "price_high": 42,
+      "price_high": 7000,
       "blurb": "Classic cedar and pressure-treated pine in 6 ft privacy, shadowbox, board-on-board and picket styles.",
       "id": "wood",
       "short": "Wood",
       "lasts": "15 to 20 years for cedar, 10 to 15 for pine",
-      "price_low": 22
+      "price_low": 3500
     },
     {
       "upkeep": "Hose it off now and then",
@@ -32,12 +32,12 @@
       "name": "Vinyl fences",
       "heights": "4, 5 or 6 ft",
       "photo": "/photos/vinyl.jpeg",
-      "price_high": 45,
-      "blurb": "Low-maintenance vinyl privacy, semi-privacy and picket fence in white, tan, gray and woodgrain finishes.",
+      "price_high": 7500,
+      "blurb": "Low-maintenance vinyl privacy, semi-privacy and picket fence in a variety of colors and finishes.",
       "id": "vinyl",
       "short": "Vinyl",
       "lasts": "20 to 30 years",
-      "price_low": 28
+      "price_low": 4500
     },
     {
       "upkeep": "Almost none",
@@ -51,12 +51,12 @@
       "name": "Aluminum and ornamental fences",
       "heights": "3, 4, 5 or 6 ft",
       "photo": "/photos/aluminum.jpeg",
-      "price_high": 50,
+      "price_high": 8500,
       "blurb": "Powder-coated aluminum that looks like wrought iron, without the rust. Great for front yards and pools.",
       "id": "aluminum",
       "short": "Aluminum",
       "lasts": "30 years or more",
-      "price_low": 30
+      "price_low": 4800
     },
     {
       "upkeep": "Almost none",
@@ -70,31 +70,12 @@
       "name": "Chain link fences",
       "heights": "3 to 8 ft",
       "photo": "/photos/chain-link.jpeg",
-      "price_high": 25,
+      "price_high": 4500,
       "blurb": "Galvanized and black vinyl-coated chain link for yards, dogs, sports areas and commercial lots.",
       "id": "chain-link",
       "short": "Chain link",
       "lasts": "15 to 20 years galvanized",
-      "price_low": 12
-    },
-    {
-      "upkeep": "Walk the line and tighten once a year",
-      "points": [
-        "Split rail and board fence",
-        "Woven wire and welded wire for livestock",
-        "Field and drive gates",
-        "Long runs priced by the foot"
-      ],
-      "good_for": "Acreage in Hendricks, Boone, Hamilton, Morgan and Shelby counties; marking property lines.",
-      "name": "Farm and ranch fences",
-      "heights": "4 to 5 ft",
-      "photo": "/photos/4-board.jpeg",
-      "price_high": 20,
-      "blurb": "Split rail, three and four-board, and woven wire fencing for acreage, pastures and horse property.",
-      "id": "farm",
-      "short": "Farm",
-      "lasts": "15 to 20 years for board, longer for wire",
-      "price_low": 10
+      "price_low": 2500
     },
     {
       "upkeep": "Check the gate latch each season",
@@ -108,12 +89,12 @@
       "name": "Pool fences",
       "heights": "4 ft and up, to local code",
       "photo": "/photos/pool.jpeg",
-      "price_high": 55,
+      "price_high": 9000,
       "blurb": "Code-minded pool enclosures with self-closing, self-latching gates in aluminum, vinyl or wood.",
       "id": "pool",
       "short": "Pool",
       "lasts": "Depends on the material",
-      "price_low": 30
+      "price_low": 5000
     },
     {
       "upkeep": "",
